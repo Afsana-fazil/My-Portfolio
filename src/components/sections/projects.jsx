@@ -27,7 +27,13 @@ const projects = [
     image: "/book-haven.png",
     description: "A clean and inviting online bookstore interface featuring curated book listings, genre browsing, and a warm aesthetic designed to make discovering your next read effortless.",
     live: "https://book-haven-six-sigma.vercel.app/"
-  }
+  },
+  {
+    title: "Teacher Portfolio",
+    image: "/portfolio.png",
+    description: "A scholarly and inspiring portfolio for Baina F S — Physics teacher with B.Sc., M.Sc., and B.Ed. in Physics — showcasing a decade of teaching excellence, board exam achievements, and a passion for making the universe click for every student.",
+    live: "https://baina-portfolio.vercel.app/"
+  },
 ];
 
 export function Projects() {
